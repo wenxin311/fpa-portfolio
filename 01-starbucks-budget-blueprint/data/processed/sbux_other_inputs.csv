@@ -1,0 +1,32 @@
+item,value,unit,source,page
+fy26_total_revenue,37910.6,USD m,"FY2026 10-K, Note 17",85
+fy26_gaap_operating_income,3691.1,USD m,"FY2026 10-K, Note 17",85
+fy26_product_distribution_total,12235.2,USD m,"FY2026 10-K, Note 17",85
+fy26_coffeehouse_opex_total,17189.8,USD m,"FY2026 10-K, Note 17",85
+fy26_ga_total,2372.9,USD m,"FY2026 10-K, Note 17",85
+fy26_nongaap_operating_income,4512.7,USD m,"Q4 FY26 earnings release, SEC 8-K Ex. 99.1 (Oct 29, 2026)",
+fy26_nongaap_eps,2.72,USD,"Q4 FY26 earnings release, SEC 8-K Ex. 99.1 (Oct 29, 2026)",
+fy26_capex,1300.0,USD m,"FY2026 10-K, MD&A Financial Highlights",30
+china_transaction_costs_in_ga,79.3,USD m,"FY2026 10-K, Note 2",62
+perf_comp_increase_corporate,114.0,USD m,"FY2026 10-K, MD&A Corporate and Other",
+lease_costs_total_fy26,3150.6,USD m,"FY2026 10-K, Note 10",75
+lease_costs_in_restructuring_fy26,309.0,USD m,"FY2026 10-K, Note 1 Leases",57
+lease_costs_total_fy25,3363.7,USD m,"FY2026 10-K, Note 10",75
+china_revenue_fy25,3160.8,USD m,"FY2026 10-K, Note 17 geographic information",84
+company_operated_revenue_fy25,30744.8,USD m,"FY2026 10-K, MD&A Revenues",30
+coffeehouses_company_operated_total_fy23,19592.0,count,FY2024 10-K coffeehouse data,
+coffeehouses_company_operated_total_fy24,21018.0,count,FY2025 10-K coffeehouse data,
+coffeehouses_company_operated_total_fy25,21514.0,count,"FY2026 10-K, coffeehouse data",7
+coffeehouses_company_operated_total_fy26,13397.0,count,"FY2026 10-K, coffeehouse data",7
+coffeehouses_licensed_total_fy23,18446.0,count,FY2024 10-K coffeehouse data,
+coffeehouses_licensed_total_fy24,19181.0,count,FY2025 10-K coffeehouse data,
+coffeehouses_licensed_total_fy25,19476.0,count,"FY2026 10-K, coffeehouse data",8
+coffeehouses_licensed_total_fy26,28210.0,count,"FY2026 10-K, coffeehouse data",8
+guidance_revenue_growth,-0.01,ratio,Q4 FY26 earnings release (FY2027 guidance),
+guidance_na_comp,0.04,ratio,Q4 FY26 earnings release (FY2027 guidance),
+guidance_margin_low,0.135,ratio,Q4 FY26 earnings release (FY2027 guidance),
+guidance_margin_high,0.14,ratio,Q4 FY26 earnings release (FY2027 guidance),
+guidance_eps_low,3.15,USD,Q4 FY26 earnings release (FY2027 guidance),
+guidance_eps_high,3.25,USD,Q4 FY26 earnings release (FY2027 guidance),
+guidance_week53_revenue,700.0,USD m,Q4 FY26 earnings release (FY2027 guidance),
+guidance_net_new_coffeehouses,1200.0,count,Q4 FY26 earnings release (FY2027 guidance),

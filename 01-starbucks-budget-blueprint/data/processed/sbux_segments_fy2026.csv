@@ -1,0 +1,41 @@
+segment,line,description,usd_m,source,page
+North America,rev_co,Company-operated coffeehouse revenue,26363.9,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,rev_lic,Licensed coffeehouse revenue,2529.1,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,rev_other,Other revenue,4.8,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,pd,Product and distribution costs,8279.3,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,ch_opex,Coffeehouse operating expenses,14878.9,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,other_opex,Other operating expenses,228.7,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,da,Depreciation and amortization,1192.6,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,ga,General and administrative,374.3,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,restructuring,Restructuring and impairments,489.8,"FY2026 10-K, Note 17 Segment Reporting",85
+North America,equity_inc,Income from equity investees,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+International,rev_co,Company-operated coffeehouse revenue,4576.3,"FY2026 10-K, Note 17 Segment Reporting",85
+International,rev_lic,Licensed coffeehouse revenue,2086.7,"FY2026 10-K, Note 17 Segment Reporting",85
+International,rev_other,Other revenue,81.4,"FY2026 10-K, Note 17 Segment Reporting",85
+International,pd,Product and distribution costs,2520.7,"FY2026 10-K, Note 17 Segment Reporting",85
+International,ch_opex,Coffeehouse operating expenses,2310.9,"FY2026 10-K, Note 17 Segment Reporting",85
+International,other_opex,Other operating expenses,244.3,"FY2026 10-K, Note 17 Segment Reporting",85
+International,da,Depreciation and amortization,169.5,"FY2026 10-K, Note 17 Segment Reporting",85
+International,ga,General and administrative,255.7,"FY2026 10-K, Note 17 Segment Reporting",85
+International,restructuring,Restructuring and impairments,95.0,"FY2026 10-K, Note 17 Segment Reporting",85
+International,equity_inc,Income from equity investees,42.8,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,rev_co,Company-operated coffeehouse revenue,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,rev_lic,Licensed coffeehouse revenue,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,rev_other,Other revenue,2172.7,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,pd,Product and distribution costs,1343.4,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,ch_opex,Coffeehouse operating expenses,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,other_opex,Other operating expenses,61.8,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,da,Depreciation and amortization,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,ga,General and administrative,3.4,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,restructuring,Restructuring and impairments,-0.1,"FY2026 10-K, Note 17 Segment Reporting",85
+Channel Development,equity_inc,Income from equity investees,252.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,rev_co,Company-operated coffeehouse revenue,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,rev_lic,Licensed coffeehouse revenue,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,rev_other,Other revenue,95.7,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,pd,Product and distribution costs,91.8,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,ch_opex,Coffeehouse operating expenses,0.0,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,other_opex,Other operating expenses,9.7,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,da,Depreciation and amortization,121.2,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,ga,General and administrative,1739.5,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,restructuring,Restructuring and impairments,103.9,"FY2026 10-K, Note 17 Segment Reporting",85
+Corporate,equity_inc,Income from equity investees,0.0,"FY2026 10-K, Note 17 Segment Reporting",85

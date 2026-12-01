@@ -1,0 +1,8 @@
+# Textbook data stays private
+private/
+**/private/
+# Mac and Jupyter clutter
+.DS_Store
+.ipynb_checkpoints/
+# Source filings stay local (cite them in the README instead)
+**/data/raw/*.pdf

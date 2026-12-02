@@ -1,0 +1,33 @@
+segment,line,description,usd_m,source,page
+North America,rev_total,Total net revenues,27373.1,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,pd,Product and distribution costs,7628.7,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,ch_opex,Coffeehouse operating expenses,13973.3,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,other_opex,Other operating expenses,281.6,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,da,Depreciation and amortization,1196.3,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,ga,General and administrative,483.3,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,restructuring,Restructuring and impairments,653.2,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+North America,equity_inc,Income from equity investees,0.0,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,rev_total,Total net revenues,7819.9,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,pd,Product and distribution costs,2749.8,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,ch_opex,Coffeehouse operating expenses,3085.6,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,other_opex,Other operating expenses,242.0,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,da,Depreciation and amortization,363.9,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,ga,General and administrative,344.3,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,restructuring,Restructuring and impairments,82.5,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+International,equity_inc,Income from equity investees,-1.8,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,rev_total,Total net revenues,1871.7,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,pd,Product and distribution costs,1168.3,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,ch_opex,Coffeehouse operating expenses,0.0,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,other_opex,Other operating expenses,60.2,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,da,Depreciation and amortization,0.0,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,ga,General and administrative,5.8,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,restructuring,Restructuring and impairments,1.9,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Channel Development,equity_inc,Income from equity investees,249.6,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,rev_total,Total net revenues,119.7,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,pd,Product and distribution costs,111.4,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,ch_opex,Coffeehouse operating expenses,0.0,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,other_opex,Other operating expenses,0.8,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,da,Depreciation and amortization,124.5,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,ga,General and administrative,1783.8,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,restructuring,Restructuring and impairments,154.4,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
+Corporate,equity_inc,Income from equity investees,0.0,"FY2026 10-K, Note 17 Segment Reporting (fiscal 2025 comparative)",85
